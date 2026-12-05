@@ -1,0 +1,11 @@
+CustomerID,Name,Age,Gender,City,Join_Date,Salary
+1,Asha,25.0,Female,Mumbai,2024-01-05 00:00:00,50000.0
+2,Rahul,30.0,Male,Delhi,2024-02-05 00:00:00,60000.0
+3,Priya,28.0,Female,Mumbai,2024-03-10 00:00:00,55000.0
+4,Amit,28.0,Male,Pune,2024-04-01 00:00:00,58000.0
+5,Sneha,28.0,Female,Delhi,2024-04-10 00:00:00,53500.0
+6,Rahul,30.0,Male,Delhi,2024-02-05 00:00:00,60000.0
+7,Vikram,22.0,Male,Pune,2024-05-15 00:00:00,45000.0
+8,Neha,28.0,Female,Nagpur,2024-06-20 00:00:00,52000.0
+9,Pooja,35.0,Female,Mumbai,2024-07-01 00:00:00,53500.0
+10,Arjun,27.0,Male,Delhi,2024-07-05 00:00:00,48000.0
